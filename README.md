@@ -4,6 +4,16 @@
 <img src="assets/logo.png" width="180" alt="BASIRA Logo"/>
 <img src="assets/banner.png" width="100%" alt="BASIRA Project Banner"/>
 
+<div align="center">
+
+[![Official Website](https://img.shields.io/badge/Official_Website-Visit-00B8D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://marwanmuhammed01290.github.io/BASIRA-Smart-Glasses/)
+
+[![Android App](https://img.shields.io/badge/Android_APK-Coming_Soon-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/marwanmuhammed01290/BASIRA-Smart-Glasses/releases)
+
+[![GitHub](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/marwanmuhammed01290/BASIRA-Smart-Glasses)
+
+</div>
+
 
 
 \# 👁️ BASIRA | بصيرة
@@ -386,19 +396,33 @@ The Android APK will be available through GitHub Releases after testing.
 
 
 
-\## 👥 Development Team
 
+## 👥 Meet Our Team
 
+BASIRA is developed by a multidisciplinary team of eight engineering students, united by a shared vision of making technology more accessible and empowering visually impaired individuals.
 
-Developed by a team of 8 engineering students as an AI and IoT graduation-style academic prototype.
+<div align="center">
 
+<table>
+  <tr>
+    <td align="center">👨‍💻<br/><b>Marwan Mohamed</b></td>
+    <td align="center">👩‍💻<br/><b>Menna Magdy</b></td>
+    <td align="center">👩‍💻<br/><b>Mariam Anwar</b></td>
+    <td align="center">👩‍💻<br/><b>Nadia Mohamed</b></td>
+  </tr>
+  <tr>
+    <td align="center">👩‍💻<br/><b>Karen Tamer</b></td>
+    <td align="center">👨‍💻<br/><b>Amr Reda</b></td>
+    <td align="center">👨‍💻<br/><b>Youssef Ahmed</b></td>
+    <td align="center">👨‍💻<br/><b>Yassen Osama</b></td>
+  </tr>
+</table>
 
+**8 Engineers. One Vision. A More Accessible Future.**
 
-Team member details will be added here.
+</div>
 
-
-
-\---
+---
 
 
 
