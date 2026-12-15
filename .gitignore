@@ -1,0 +1,65 @@
+# BASIRA - Git Ignore
+
+# API Keys & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+credentials.json
+secrets.h
+google-services.json
+
+# Flutter & Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+*.apk
+*.aab
+
+# Android
+.gradle/
+local.properties
+key.properties
+*.jks
+*.keystore
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# ESP32 & Arduino
+.pio/
+*.bin
+*.elf
+*.hex
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# System Files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Audio & Temporary Recordings
+*.wav
+*.pcm
+recordings/
+uploads/
+# Generated Flutter files
+ephemeral/
+.plugin_symlinks/
+
+# Old backend backups
+main_before_*.py
