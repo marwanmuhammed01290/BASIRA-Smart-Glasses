@@ -521,6 +521,7 @@ Explore the technical documentation to understand, install, and develop the BASI
 | [Flutter Application](mobile_app/) | Android application source code |
 | [FastAPI Backend](backend/) | AI services and server-side implementation |
 | [Official Website](https://marwanmuhammed01290.github.io/BASIRA-Smart-Glasses/) | Official BASIRA project showcase |
+| [System Architecture](documentation/ARCHITECTURE.md) | Complete system architecture, data flows and communication workflows |
 
 
 
