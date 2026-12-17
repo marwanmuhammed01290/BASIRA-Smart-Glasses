@@ -508,6 +508,35 @@ The physical BASIRA prototype integrates intelligent sensors, embedded electroni
 
 </div>
 
+## 📚 Project Documentation
 
+Explore the technical documentation to understand, install, and develop the BASIRA system.
+
+| Documentation | Description |
+|---|---|
+| [Installation & Setup Guide](documentation/INSTALLATION.md) | Complete system installation and configuration |
+| [Backend API Documentation](documentation/API.md) | Reference for all 19 backend endpoints |
+| [Hardware Documentation](documentation/HARDWARE.md) | Hardware architecture, pin mapping, sensors and embedded algorithms |
+| [ESP32 Firmware](firmware/) | Embedded system source code |
+| [Flutter Application](mobile_app/) | Android application source code |
+| [FastAPI Backend](backend/) | AI services and server-side implementation |
+| [Official Website](https://marwanmuhammed01290.github.io/BASIRA-Smart-Glasses/) | Official BASIRA project showcase |
+
+
+
+## 👥 Development Team
+
+BASIRA was developed by a multidisciplinary engineering team.
+
+| Team Members | Team Members |
+|---|---|
+| Marwan Mohamed | Menna Magdy |
+| Mariam Anwar | Nadia Mohamed |
+| Karen Tamer | Amr Reda |
+| Youssef Ahmed | Yassen Osama |
+
+---
+
+**BASIRA — Technology That Gives Insight.**
 
 

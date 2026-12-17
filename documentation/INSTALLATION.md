@@ -292,7 +292,11 @@ Do not publish personal Wi-Fi credentials.
 
 | Microphone 2 | SCK | 13 |
 
-| Microphone 2 | SD | 14 |
+| Microphone 2 | SD | 23 |
+
+| Vibration Motor 1 | Control | 14 |
+
+| Vibration Motor 2 | Control | 16 |
 
 
 
