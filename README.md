@@ -524,6 +524,11 @@ Explore the technical documentation to understand, install, and develop the BASI
 | [System Architecture](documentation/ARCHITECTURE.md) | Complete system architecture, data flows and communication workflows |
 
 
+## Interactive Project Presentation
+
+Explore the complete BASIRA project through our interactive presentation, including system architecture, hardware components, AI features, and application workflows.
+
+[![View Presentation](https://img.shields.io/badge/View-Interactive_Presentation-009688?style=for-the-badge)](https://marwanmuhammed01290.github.io/BASIRA-Smart-Glasses/BASIRA-Presentation.html)
 
 ## 👥 Development Team
 
@@ -540,4 +545,10 @@ BASIRA was developed by a multidisciplinary engineering team.
 
 **BASIRA — Technology That Gives Insight.**
 
+## License
 
+Copyright © 2026 BASIRA Development Team.
+
+**All Rights Reserved.**
+
+See the [LICENSE](LICENSE) file for details.
